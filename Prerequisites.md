@@ -96,7 +96,7 @@ If both commands return version info and language lists, you’re all set!
 Once the prerequisites are installed, start the application as described in the main README:
 
 ```bash
-java -jar target/pdf-to-text-ui-*.jar
+java -jar app/pdf-to-text-ui.jar
 ```
 
 > ⚠️ **Important**: Always open a **new terminal or IDE** after modifying the `PATH`, so the changes take effect.
