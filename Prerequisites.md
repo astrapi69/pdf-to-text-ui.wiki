@@ -1,8 +1,6 @@
 ## 🛠️ Prerequisites
 
-This application uses **Tesseract OCR** for optical character recognition (OCR) and **`pdftoppm`** (from the Poppler
-utilities) to convert PDF pages into images. Both tools must be **installed and available in your system’s `PATH`**
-before running the application.
+This application uses **Tesseract OCR** for optical character recognition (OCR) and **`pdftoppm`** (from the Poppler utilities) to convert PDF pages into images. Both tools must be **installed and available in your system’s `PATH`** before running the application.
 
 ---
 
@@ -32,8 +30,7 @@ pdftoppm -v                # Shows Poppler version
 tesseract --list-langs     # Lists available OCR languages (e.g., eng, deu)
 ```
 
-> 💡 **Note**: The English language model (`eng`) is included by default. Other languages must be installed separately (
-> e.g., `tesseract-ocr-deu` for German).
+> 💡 **Note**: The English language model (`eng`) is included by default. Other languages must be installed separately (e.g., `tesseract-ocr-deu` for German).
 
 ---
 
@@ -41,12 +38,12 @@ tesseract --list-langs     # Lists available OCR languages (e.g., eng, deu)
 
 #### Step 1: Install Tesseract OCR
 
-1. Go to the **[Tesseract Windows installer page](https://github.com/UB-Mannheim/tesseract/wiki)** (recommended builds
-   by UB Mannheim).
-2. Download the latest installer (e.g., `tesseract-ocr-w64-setup-5.3.3.20231005.exe` for 64-bit).
+1. Go to the **[Tesseract Windows installer page](https://github.com/UB-Mannheim/tesseract/wiki)** (recommended builds by UB Mannheim).
+2. Download the latest **64-bit installer** (e.g., `tesseract-ocr-w64-setup-5.5.0.20241111.exe`).
 3. Run the `.exe` file and follow the setup wizard.
-4. **Important**: During installation, **check the option “Add to PATH”** (or manually add the install directory to your
-   system `PATH`).
+4. **Important**:  
+   - During installation, **check the option “Add to PATH”** (or manually add the install directory to your system `PATH`).  
+   - **Do not install Tesseract into an existing folder that contains other files.** The uninstaller removes the **entire installation directory**, including all its contents. Use the default path or a new empty folder.
 
    Default install path:
    ```
@@ -54,8 +51,7 @@ tesseract --list-langs     # Lists available OCR languages (e.g., eng, deu)
    ```
 
 5. (Optional) Select additional language packs during setup (e.g., **German**, **French**).  
-   → Alternatively, download language files manually from [tessdata](https://github.com/tesseract-ocr/tessdata) and
-   place them in:
+   → Alternatively, download `.traineddata` files from the [tessdata repository](https://github.com/tesseract-ocr/tessdata) (compatible with Tesseract 4.0+) and place them in:
    ```
    C:\Program Files\Tesseract-OCR\tessdata
    ```
@@ -73,9 +69,9 @@ tesseract --list-langs     # Lists available OCR languages (e.g., eng, deu)
    C:\poppler\Library\bin
    ```
 
-   **How to add to PATH on Windows 10/11**:
-    - Press `Win + S`, search for **"Edit environment variables"** → open it
-    - Under **System Variables**, find `Path` → click **Edit** → **New** → paste the path above → **OK**
+   **How to add to PATH on Windows 10/11**:  
+   - Press `Win + S`, search for **"Edit environment variables"** → open it  
+   - Under **System Variables**, find `Path` → click **Edit** → **New** → paste the path above → **OK**
 
 #### Step 3: Verify the installation
 
@@ -87,7 +83,7 @@ pdftoppm -v
 tesseract --list-langs
 ```
 
-If both commands return version info and language lists, you’re all set!
+If these commands return version info and language lists, you’re all set!
 
 ---
 
